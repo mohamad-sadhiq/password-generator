@@ -34,5 +34,5 @@ You can generate, view, and copy passwords with just one click.
 4. Use the **copy icon** to copy the password to your clipboard.  
 
 ---
-
+![Password Generator Screenshot](images/Screenshot%202025-09-10%20225736.png)
 
